@@ -26,3 +26,8 @@ This course provides students with hands-on experience in a CPE-like environment
 
 ## Syllabus   
 Noted: Students are required to read the [syllabus](./Syllabus.md) carefully. Please be aware that the course schedule may be adjusted depending on the study progress.
+
+## **劉繐慈/1133336**
+
+## Repo description
+- 這個資料庫用來記錄上資料結構這堂課的學習成果
